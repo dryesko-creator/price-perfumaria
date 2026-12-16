@@ -1,0 +1,498 @@
+[
+  {
+    "name": "Lattafa Asad",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "209,90",
+    "image": "p-lattafa-asad.webp"
+  },
+  {
+    "name": "Armaf Odyssey Mandarin Sky",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "229,90",
+    "image": "p-armaf-odyssey-mandarin-sky.webp"
+  },
+  {
+    "name": "Lattafa Asad Bourbon",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "249,90",
+    "image": "p-lattafa-asad-bourbon.webp"
+  },
+  {
+    "name": "Lattafa Yara Elixir",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "219,90",
+    "image": "https://epicimportados.com/image/catalog/produtos/Lataffa/66044.jpg"
+  },
+  {
+    "name": "Armaf Club de Nuit Intense Man Pure EDP",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "150 ml",
+    "price": "399,90",
+    "image": "https://shop.price.com.hk/space/ec_product/images/20210430/bcb97ff5792ed7bcd4bd.jpg"
+  },
+  {
+    "name": "Lattafa Tharwah Gold",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "449,90",
+    "image": "p-lattafa-tharwah-gold.webp"
+  },
+  {
+    "name": "Afnan Supremacy Collector's Edition",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "399,90",
+    "image": "p-afnan-supremacy-collector-s-edition.webp"
+  },
+  {
+    "name": "Lattafa Afeef",
+    "category": "Árabes",
+    "gender": "Unissex",
+    "size": "100 ml",
+    "price": "449,90",
+    "image": "p-lattafa-afeef.webp"
+  },
+  {
+    "name": "French Avenue Liquid Brun",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "329,90",
+    "image": "p-french-avenue-liquid-brun.webp"
+  },
+  {
+    "name": "French Avenue Vulcan Feu",
+    "category": "Árabes",
+    "gender": "Unissex",
+    "size": "100 ml",
+    "price": "329,90",
+    "image": "p-french-avenue-vulcan-feu.webp"
+  },
+  {
+    "name": "Rasasi Hawas Black",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "289,90",
+    "image": "p-rasasi-hawas-black.webp"
+  },
+  {
+    "name": "Armaf Odyssey Aqua Edition",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "219,90",
+    "image": "p-armaf-odyssey-aqua-edition.webp"
+  },
+  {
+    "name": "Armaf Club de Nuit Maleka",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "239,90",
+    "image": "p-armaf-club-de-nuit-maleka.webp"
+  },
+  {
+    "name": "Maison Alhambra Delilah",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "229,90",
+    "image": "p-maison-alhambra-delilah.webp"
+  },
+  {
+    "name": "Lattafa Khamrah Qahwa",
+    "category": "Árabes",
+    "gender": "Unissex",
+    "size": "100 ml",
+    "price": "219,90",
+    "image": "p-lattafa-khamrah-qahwa.webp"
+  },
+  {
+    "name": "Lattafa Eclaire",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "279,90",
+    "image": "p-lattafa-eclaire.webp"
+  },
+  {
+    "name": "Al Wataniah Sabah Al Ward Garden",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "219,90",
+    "image": "https://cdn.atacadoconnect.com/produtos/1382877/perfume-al-wataniah-sabah-al-ward-garden-edp-100ml-1382877-twmw2.webp"
+  },
+  {
+    "name": "Lattafa Fakhar Pride Of",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "219,90",
+    "image": "p-lattafa-fakhar-pride-of.webp"
+  },
+  {
+    "name": "Armaf Club de Nuit Woman Extrait",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "70 ml",
+    "price": "269,90",
+    "image": "https://fimgs.net/mdimg/secundar/o.128432.jpg"
+  },
+  {
+    "name": "Al Wataniah Attar Al Wesal",
+    "category": "Árabes",
+    "gender": "Unissex",
+    "size": "100 ml",
+    "price": "179,90",
+    "image": "p-al-wataniah-attar-al-wesal.webp"
+  },
+  {
+    "name": "Rasasi Hawas Malibu",
+    "category": "Árabes",
+    "gender": "Unissex",
+    "size": "100 ml",
+    "price": "229,90",
+    "image": "p-rasasi-hawas-malibu.webp"
+  },
+  {
+    "name": "Armaf Delights Yum Yum",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "229,90",
+    "image": "p-armaf-delights-yum-yum.webp"
+  },
+  {
+    "name": "Armaf Club de Nuit Urban Man Elixir",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "105 ml",
+    "price": "299,90",
+    "image": "p-armaf-club-de-nuit-urban-man-elixir.webp"
+  },
+  {
+    "name": "Lattafa Musamam Black Intense",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "279,90",
+    "image": "p-lattafa-musamam-black-intense.webp"
+  },
+  {
+    "name": "Lattafa Angham Second Song",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "219,90",
+    "image": "p-lattafa-angham-second-song.webp"
+  },
+  {
+    "name": "Lattafa Atheeri",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "379,90",
+    "image": "p-lattafa-atheeri.webp"
+  },
+  {
+    "name": "Armaf Odyssey Mandarin Sky Elixir",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "269,90",
+    "image": "p-armaf-odyssey-mandarin-sky-elixir.webp"
+  },
+  {
+    "name": "Lattafa Khamrah Waha",
+    "category": "Árabes",
+    "gender": "Unissex",
+    "size": "100 ml",
+    "price": "299,90",
+    "image": "p-lattafa-khamrah-waha.webp"
+  },
+  {
+    "name": "Lattafa Yara Tous",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "189,90",
+    "image": "https://cdn.awsli.com.br/800x800/2776/2776816/produto/357091226/d_nq_np_2x_970139-mlu79111808311_092024-f-perfume-arabe-yara-tous-lattafa-eua-de-hlci239x61.webp"
+  },
+  {
+    "name": "Lattafa Asad Elixir",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "259,90",
+    "image": "https://media.marionnaud.fr/medias/sys_master/prd-images/haa/h5c/12634511966238/prd-back-103959097_2000x2000/prd-back-103959097-2000x2000.png"
+  },
+  {
+    "name": "Dior Sauvage EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "699,90",
+    "image": "https://www.sephora.fr/on/demandware.static/-/Sites-masterCatalog_Sephora/default/dwd714a23d/images/hi-res/PID_principal/PID_principal_1/P2266017_principal.jpg"
+  },
+  {
+    "name": "Carolina Herrera 212 VIP Black",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "649,90",
+    "image": "p-carolina-herrera-212-vip-black.webp"
+  },
+  {
+    "name": "Rabanne 1 Million EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "449,90",
+    "image": "p-rabanne-1-million-edt.webp"
+  },
+  {
+    "name": "Rabanne Invictus EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "484,90",
+    "image": "https://www.sephora.fr/on/demandware.static/-/Sites-masterCatalog_Sephora/default/dw6960cf8c/images/hi-res/alternates/PID_alternate1/PID_alternate1_532/P1441001_1.jpg"
+  },
+  {
+    "name": "Versace Eros EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "649,90",
+    "image": "https://u-mercari-images.mercdn.net/photos/m60774592742_1.jpg"
+  },
+  {
+    "name": "Giorgio Armani Acqua di Giò EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "599,90",
+    "image": "p-giorgio-armani-acqua-di-gio-edt.webp"
+  },
+  {
+    "name": "Dior Sauvage EDP",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "899,90",
+    "image": "p-dior-sauvage-edp.webp"
+  },
+  {
+    "name": "Carolina Herrera 212 VIP Men EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "599,90",
+    "image": "p-carolina-herrera-212-vip-men-edt.webp"
+  },
+  {
+    "name": "Versace Dylan Blue EDT",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "549,90",
+    "image": "p-versace-dylan-blue-edt.webp"
+  },
+  {
+    "name": "Yves Saint Laurent Y EDP",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "60 ml",
+    "price": "769,90",
+    "image": "p-yves-saint-laurent-y-edp.webp"
+  },
+  {
+    "name": "Carolina Herrera Good Girl EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "80 ml",
+    "price": "649,90",
+    "image": "p-carolina-herrera-good-girl-edp.webp"
+  },
+  {
+    "name": "Lancôme La Vie Est Belle EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "879,90",
+    "image": "p-lancome-la-vie-est-belle-edp.webp"
+  },
+  {
+    "name": "Carolina Herrera 212 VIP Rosé EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "80 ml",
+    "price": "649,90",
+    "image": "p-carolina-herrera-212-vip-rose-edp.webp"
+  },
+  {
+    "name": "Rabanne Lady Million EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "80 ml",
+    "price": "599,90",
+    "image": "https://static.beautytocare.com/media/catalog/product/p/a/paco-rabanne-lady-million-eau-de-parfum-80ml.jpg"
+  },
+  {
+    "name": "Rabanne Olympéa EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "80 ml",
+    "price": "579,90",
+    "image": "p-rabanne-olympea-edp.webp"
+  },
+  {
+    "name": "Rabanne Fame EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "50 ml",
+    "price": "599,90",
+    "image": "https://f.fcdn.app/imgs/b2aeb6/www.sanroque.com.uy/sanruy/aee1/original/catalogo/130461_130461_1/1920-1200/perfume-rabanne-fame-edp-50ml-perfume-rabanne-fame-edp-50ml.jpg"
+  },
+  {
+    "name": "Yves Saint Laurent Libre EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "90 ml",
+    "price": "949,90",
+    "image": "p-yves-saint-laurent-libre-edp.webp"
+  },
+  {
+    "name": "Yves Saint Laurent Black Opium EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "90 ml",
+    "price": "999,90",
+    "image": "p-yves-saint-laurent-black-opium-edp.webp"
+  },
+  {
+    "name": "Versace Bright Crystal EDT",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "90 ml",
+    "price": "649,90",
+    "image": "p-versace-bright-crystal-edt.webp"
+  },
+  {
+    "name": "Dior J'adore EDP",
+    "category": "Importados",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "899,90",
+    "image": "p-dior-j-adore-edp.webp"
+  },
+  {
+    "name": "Lattafa Asad Polar",
+    "category": "Lançamentos",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "379,90",
+    "image": "p-lattafa-asad-polar.webp"
+  },
+  {
+    "name": "Yves Saint Laurent MYSLF Eau de Parfum",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "649,90",
+    "image": "https://www.yslbeauty.com/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dw405a90cf/Fragrance/ForHim/MYSLF/WW-51115YSL/WW-51115YSL-alt2.png?sfrm=png&sw=1340"
+  },
+  {
+    "name": "Al Wataniah Sabah Al Ward",
+    "category": "Árabes",
+    "gender": "Feminino",
+    "size": "100 ml",
+    "price": "209,90",
+    "image": "p-al-wataniah-sabah-al-ward.webp"
+  },
+  {
+    "name": "Rabanne 1 Million Parfum",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "499,90",
+    "image": "https://www.sephora.com.mx/on/demandware.static/-/Sites-masterCatalog_Sephora/es_MX/dw4039de18/images/hi-res/eau-de-parfum-paco-rabanne-paco-rabanne-one-million-parfum-edp-100ml3349668579839C.jpg"
+  },
+  {
+    "name": "Rabanne 1 Million Elixir",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "599,90",
+    "image": "p-rabanne-1-million-elixir.webp"
+  },
+  {
+    "name": "Rabanne Invictus Victory EDP",
+    "category": "Importados",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "519,90",
+    "image": "https://f.fcdn.app/imgs/7c637b/www.sanroque.com.uy/sanruy/2c27/original/catalogo/130183_130183_1/1500-1500/perfume-rabanne-invictus-victory-edp-100ml-perfume-rabanne-invictus-victory-edp-100ml.jpg"
+  },
+  {
+    "name": "Afnan 9PM",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "189,90",
+    "image": "p-afnan-9pm.webp"
+  },
+  {
+    "name": "Lattafa Fakhar Black",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "199,90",
+    "image": "p-lattafa-fakhar-black.webp"
+  },
+  {
+    "name": "Lattafa Qaed Al Fursan",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "90 ml",
+    "price": "189,90",
+    "image": "https://harufuhaus.co.ke/storage/images/products/bitd-130/69f9189f242f1-1777932447-bdXkD-2560w.jpg"
+  },
+  {
+    "name": "Al Wataniah Bareeq Al Dhahab",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "159,90",
+    "image": "p-al-wataniah-bareeq-al-dhahab.webp"
+  },
+  {
+    "name": "Lattafa Bade'e Al Oud Oud for Glory",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "229,90",
+    "image": "p-lattafa-bade-e-al-oud-oud-for-glory.webp"
+  },
+  {
+    "name": "Maison Alhambra Salvo Intense",
+    "category": "Árabes",
+    "gender": "Masculino",
+    "size": "100 ml",
+    "price": "229,90",
+    "image": "p-maison-alhambra-salvo-intense.webp"
+  }
+]

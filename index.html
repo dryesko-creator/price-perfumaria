@@ -482,10 +482,18 @@ body.has-cart .fab{display:flex!important}
 .dialog{max-height:92vh;overflow:auto}
 footer{padding-bottom:70px}
 .cart-bottom .seal{font-weight:800;color:var(--wine2);margin:0 0 6px}
+.topline.ticker{overflow:hidden;white-space:nowrap;padding:9px 0;text-align:left}
+.ticker-track{display:inline-flex;animation:ticker 32s linear infinite;will-change:transform}
+.ticker-group{display:inline-flex;flex-shrink:0}
+.ticker-group span{padding:0 22px;font-size:11px;letter-spacing:1.3px}
+.topline.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:650px){.ticker-track{animation-duration:24s}.ticker-group span{font-size:10px;padding:0 16px}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
 </style>
 </head>
 <body>
-<div class="topline">Perfumes 100% originais e lacrados • Entrega grátis por motoboy em SP (capital)</div>
+<div class="topline ticker" aria-label="Perfumes 100% originais e lacrados. Entrega grátis por motoboy em SP (capital). Pix, cartão ou dinheiro. Parcelamento direto com entrada. Pedido pelo WhatsApp."><div class="ticker-track" aria-hidden="true"><div class="ticker-group"><span>✦ Perfumes 100% originais e lacrados</span><span>✦ Entrega grátis por motoboy em SP (capital)</span><span>✦ Pix, cartão ou dinheiro</span><span>✦ Parcelamento direto com entrada</span><span>✦ Pedido rápido pelo WhatsApp</span><span>✦ Árabes e importados de grife</span></div><div class="ticker-group"><span>✦ Perfumes 100% originais e lacrados</span><span>✦ Entrega grátis por motoboy em SP (capital)</span><span>✦ Pix, cartão ou dinheiro</span><span>✦ Parcelamento direto com entrada</span><span>✦ Pedido rápido pelo WhatsApp</span><span>✦ Árabes e importados de grife</span></div></div></div>
 <header id="inicio">
   <nav class="nav">
     <a href="#inicio" class="brand-mini" style="text-decoration:none">PERFUMARIA<small>PRICE</small></a>
